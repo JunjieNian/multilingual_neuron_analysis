@@ -1,0 +1,17 @@
+# Multilingual Neuron Analysis - Configuration
+# Copy this file to config.yaml and fill in your paths.
+
+# Path to the neuron activation cache directory (contains meta.json, base/, index/, etc.)
+cache_root: "/path/to/your/cache"
+
+# Path to the evaluation JSON file (model predictions and accuracy)
+eval_file: "/path/to/your/eval.json"
+
+# Output directory for results and figures (default: ./results)
+output_dir: "./results"
+
+# Path to NAD_Next project root (only needed if NAD_Next is not pip-installed)
+# nad_next_path: "/path/to/NAD_Next"
+
+# Path to quality neuron results JSON (needed by QualityNeuronSelector and SpanishStyleSelector)
+# quality_neuron_path: "/path/to/quality_neurons_results.json"
